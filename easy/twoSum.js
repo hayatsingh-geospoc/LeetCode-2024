@@ -11,7 +11,7 @@ let twoSum = (array, target) => {
   }
 };
 
-let array = [3, 7, 5, 15];
+let array = [3, 7, 15, 5];
 let target = 8;
 
 console.log(twoSum(array, target));

@@ -1,4 +1,16 @@
-let str = 'Dear hayat you are the best';
+let str =
+  'Dear hayat you are the best i have to clear the interview at any cost';
+
+let reverseString = (str) => {
+  let revStr = str.split(' ');
+  let newStrArray = '';
+  for (let i = revStr.length - 1; i > 0; i--) {
+    newStrArray = newStrArray + revStr[i] + ' ';
+  }
+  return newStrArray;
+};
+
+console.log(reverseString(str));
 
 // let reverseString = (str) => {
 //   if (str.length === 1) {
@@ -15,17 +27,17 @@ let str = 'Dear hayat you are the best';
 // };
 
 // console.log(reverseString(str));
-cde23
+// cde23
 // second approachx
 
-let arrStr = str.split('');
-console.log(arrStr);
+// let arrStr = str.split('');
+// console.log(arrStr);
 
-let tempArr = [];
+// let tempArr = [];
 
-for (let i = arrStr.length; i >= 0; i--) {
-  console.log(arrStr[i]);
-  v.push(arrStr[i]);
-}
+// for (let i = arrStr.length; i >= 0; i--) {
+//   console.log(arrStr[i]);
+//   v.push(arrStr[i]);
+// }
 
-console.log(tempArr);
+// console.log(tempArr);
