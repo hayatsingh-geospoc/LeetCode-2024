@@ -1,25 +1,15 @@
-// check the string is palindrome or not
-//  example: 111 , 9009 , 151
+// Palindrome number
 
-
-let palindromeNumber  =  515;
-palindromeNumber = palindromeNumber.toString();
-//console.log(palindromeNumber.split(''))
-
-let str = ''
-for(let i = 0; i<=palindromeNumber.length-1;i++){
-    str = str  + palindromeNumber[i];
+const checkPalindrome = (data) => {
+  const newData = data.toLowerCase();
+  let reversed = newData.split('').reverse().join('');
+  if (newData === reversed) {
+    return 'its palindrome';
+  } else {
+    return 'Not an palindrome';
+  }
 };
 
-console.log(str == palindromeNumber);
+let palindrome = 'Nitin';
 
-
-
-
-let palindromeFunction = (number)=> {
-let str = number.toString();
-let palindromeReverse = str.split('').reverse().join('');
-return palindromeReverse;
-};
-
-console.log(palindromeFunction(67676))
+console.log(checkPalindrome(palindrome));
