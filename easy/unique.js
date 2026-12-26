@@ -1,40 +1,21 @@
-// function removeUniqueElements(arr) {
-//   return arr.filter((value, index, array) => {
-//     return array.indexOf(value) !== array.lastIndexOf(value);
-//   });
-// }
+// Remove duplicate from an array
 
-// // Example usage:
-// const originalArray = [1, 2, 3, 4, 1, 2, 5, 6, 7];
-// const arrayWithDuplicates = removeUniqueElements(originalArray);
+let array = [1, 2, 2, 3, 1, 8, 9, 3, 1, 9, 4, 5, 8, 8];
 
-// console.log(arrayWithDuplicates);
-
-let array = [4, 5, 6, 2, 4, 6, 5, 4];
-
-// let uniqueElements = (arr) => {
-//   return arr.filter((ele, index, arrays) => {
-//     //console.log(arrays);
-//     return arrays.indexOf(ele) == array.lastIndexOf(ele);
-//   });
+// const removeDuplicate = (array) => {
+//   let obj = {};
+//   let uniqueArray = [];
+//   for (let i = 0; i < array.length; i++) {
+//     if (obj[array[i]] == undefined) {
+//       obj[array[i]] = true;
+//       uniqueArray.push(array[i]);
+//     }
+//   }
+//   return uniqueArray;
 // };
 
-// console.log(uniqueElements(array));
+const removeDuplicate = (array) => {
+  return [...new Set(array)];
+};
 
-function getUniqueElements(arr) {
-  return arr.filter((item, index, array) => {
-    return array.indexOf(item) === array.lastIndexOf(item);
-  });
-}
-
-// Example usage
-//let array = [1, 2, 3, 2, 4, 5, 6, 3, 3, 4];
-let uniqueElements = getUniqueElements(array);
-
-//console.log(uniqueElements);
-
-let arr = [3, 4, 6, 4, 7, 4, 7, 5, 8, 6, 7, 8, 6, 5];
-
-let uniqueArr = [...new Set(arr)];
-
-console.log(uniqueArr);
+console.log(removeDuplicate(array));
